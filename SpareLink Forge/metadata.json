@@ -1,0 +1,6 @@
+{
+  "name": "SpareLink Forge",
+  "description": "Emergency factory spare-part discovery, messy-data normalization, and hyperlocal dispatch across MIDC Hingna, Butibori, and MIHAN in Nagpur.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
